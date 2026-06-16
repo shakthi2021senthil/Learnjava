@@ -1,0 +1,35 @@
+
+
+get input from user
+set into variable
+
+check code 
+
+if code = 15 discount is 5
+if code = 20 discount is 7
+if code = 25 discount is 10
+if code = 30 discount is 15
+
+print the discount
+
+
+5
+
+"5"
+
+nextline()
+aslfdkaslfdk564
+
+500
+
+parseint("500")
+
+500
+
+int varibel  = parseInt("500")
+
+
+while (conditio)
+{
+	
+}
